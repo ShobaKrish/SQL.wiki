@@ -11,3 +11,11 @@ The basic syntax for using sp_executesql:
 Hide   Copy Code
 sp_executesql [@SQLStatement],[@ParameterDefinitionList],
 [@ParameterValueList]
+
+
+2.Triggers
+
+https://www.c-sharpcorner.com/UploadFile/a53f1a/triggers-in-sql-server/
+
+1.After (after action)
+2.Instead of (before action)
